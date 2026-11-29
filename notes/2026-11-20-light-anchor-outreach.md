@@ -21,6 +21,8 @@
 | (계정2) | | | | |
 
 - 100만 뷰 릴스 2개 링크:
+  - 360만 뷰: https://www.instagram.com/reel/DVaq8uakWoT/
+  - 130만 뷰: https://www.instagram.com/reel/DR11wwEESwx/
 - Claude Code 편집 방식 (입력 → 출력, 1개 만드는 데 걸리는 시간):
 
 ### 2. 작업 샘플 (공개 게시 X, 보여주기용)
