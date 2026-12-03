@@ -12,6 +12,6 @@
 - 아직 모르는 것: 네이버 "지도(플레이스)"인지 "블로그 글"인지, 진료/입원/투석 중 무엇인지.
 
 ## 다음 (계획)
-- 기록표 다시 인쇄: `projects/clinic-content/print/visit-source-tally.pdf`
+- (완료 12-03) 기록표 PDF 직원에게 다시 보냄: `projects/clinic-content/print/visit-source-tally.pdf`
 - 이번엔 없어지지 않게: 접수 모니터 옆 벽/책상에 테이프로 붙이기
 - 12월 한 달 세고, 2027-01 첫 주에 다시 숫자 받기
