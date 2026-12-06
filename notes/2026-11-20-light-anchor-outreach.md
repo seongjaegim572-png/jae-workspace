@@ -5,6 +5,7 @@
 - 커피챗 링크: cal.com/team/light-anchor/coffee-chat (아직 예약 안 함)
 - 2026-11-20: 커피챗 슬롯 마감. founders@lightanchor.ai로 소개+링크드인 보내 달라는 답 받음 → Gmail 초안 준비
 - 2026-11-20: 이메일 발송 완료 (Jae가 직접)
+- 2026-12-06: Jae 확인 — Light Anchor(YC 투자 스타트업)와 커피챗 하기로 함. 날짜는 기록 안 됨
 
 ## 다음 할 일 (계획)
 - [ ] 답장 오면 24시간 안에 답하기
