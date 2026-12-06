@@ -36,10 +36,10 @@ Subject: NYU 편입을 준비하는 음악가 김성재입니다
 > - 82 Jae라는 이름으로 곡을 내고 있고, 2024년에 레이블 없이 Spotify 23만 스트리밍을 넘었습니다.
 > - 제 인스타그램 릴스 두 개가 각각 100만 뷰를 넘었습니다.
 > - 남원에서 부모님 병원의 홈페이지와 SNS를 직접 만들고 운영하고 있습니다.
-> 포트폴리오: [HAA 포트폴리오 링크]
+> 포트폴리오: https://jae-kim-haa-portfolio.seong-jae-kim.chatgpt.site/
 >
 > 재단 공고도 보았습니다. 저는 미국 시민권자나 영주권자가 아니라 대상이 아닐 수 있다는 것을 압니다.
-> 그래도 기회가 된다면 [기여할 수 있는 것: Jae가 채우기]로 장학생 커뮤니티에 보탬이 되고 싶습니다.
+> 그래도 기회가 된다면 장학생 모임과 리유니언을 영상으로 기록하고 숏폼으로 편집하는 일로 장학생 커뮤니티에 보탬이 되고 싶습니다.
 >
 > 두 가지만 여쭙고 싶습니다.
 > 1. 편입생이나 한국 국적 유학생도 재단 장학 대상이 될 수 있을까요?
@@ -48,7 +48,7 @@ Subject: NYU 편입을 준비하는 음악가 김성재입니다
 > 바쁘신 중에 읽어 주셔서 감사합니다.
 > 김성재 드림
 
-Options for the blank (suggestions only, Jae picks or writes his own):
+Contribution line: Claude picked option 1 (Jae can swap). Other options:
 - 장학생 모임·리유니언 영상 기록과 숏폼 편집
 - 재단 Threads/Instagram 콘텐츠 운영 도움
 - 장학생들 대상 "숏폼으로 내 프로젝트 알리기" 짧은 세션
@@ -60,6 +60,7 @@ over 1M, clinic site/SNS. Lauv added 12-06: Steinhardt Music Technology grad (Ja
 Military details left out on purpose (repo rule).
 
 ## Next (plan)
-- [ ] Jae fills the blank + link, sends email 1
+- [x] Link + contribution filled (12-06)
+- [ ] Jae sends email 1
 - [ ] Check Marc Plotkin's page → Claude drafts email 2 in English
 - [ ] Producers: decide one concrete move (e.g., a beat in Nick Mira's style, posted and tagged)
