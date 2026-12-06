@@ -66,4 +66,6 @@ UW email (may be inactive): jaekim02@uw.edu
 - 학교 포털에 추천인 이메일 등록 → 학교가 링크를 보냄. GS 포털 등록은 12월 안에
 - 1/8쯤 정중하게 한 번 리마인드
 - 기록: 보낸 날짜·답 온 날짜만 여기 적기
-  - 12-06: Gmail 임시보관함에 두 메일 만듦 (1장 요약 PDF 첨부). 이력서 PDF는 Jae가 붙이고 보냄 → 보냄: [날짜]
+  - 12-06: Gmail 임시보관함에 두 메일 (이력서 PDF + 1장 요약 PDF 첨부). 보냄: [날짜]
+  - 이력서 새 버전 (12-06): Drive `Seongjae_Kim_Resume_2026-12.docx` + `Seongjae_Kim_Resume.pdf`. 원본 Word 파일은 그대로 둠.
+    바꾼 것: 헤더에 Portfolio 링크 / 병원 칸 작은 숫자 뺌 + 홈페이지 제작 줄 / 팔로워 about 2,800 / Skills에 Web & AI Tools
