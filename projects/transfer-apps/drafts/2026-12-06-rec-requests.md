@@ -1,0 +1,58 @@
+# 추천서 부탁 메일 (초안) — 2026-12-06
+
+상태: **초안**. 보내는 건 Jae가 직접. 12/13까지.
+`[ ]` 칸은 Jae만 아는 사실 → 채우고 보내기. 모르는 건 지어내지 않았음.
+
+교수 페이지 확인 (12-06): 둘 다 UW 현직 Professor로 나옴. 이메일은 각 교수 페이지에 공개.
+- Burdzy (Math): https://sites.math.washington.edu//~burdzy/
+- Handwerk (English): https://english.washington.edu/people/gary-handwerk
+
+---
+
+## 1. Prof. Handwerk (이미 Brown 추천서 써 주심 → 업데이트 부탁)
+
+**Subject:** Recommendation request – transfer to NYU and Columbia (Seongjae Kim)
+
+Dear Professor Handwerk,
+
+I hope you're doing well. This is Seongjae (Jae) Kim. I took your [과목 이름] in [분기/연도] and went to Paris with you in Autumn 2024.
+
+Thank you again for writing my recommendation for Brown last year. It didn't work out, but I'm applying again, and I'd be grateful if you could write for me one more time.
+
+I'm applying to transfer for Fall 2027:
+- Columbia School of General Studies – I'm aiming for **January 15**
+- NYU (Clive Davis Institute of Recorded Music) – **March 1**
+
+Since then, I've been serving in the Korean military as an English linguist, and I've kept making music and content. [1~2줄: Brown 이후 달라진 것, 직접 쓰기]
+
+If you're able to, I can send a short summary of what I've done since last year, my essay drafts, and the submission links from each school. If the timing doesn't work, I completely understand.
+
+Thank you,
+Seongjae (Jae) Kim
+[UW 학번/이메일]
+
+---
+
+## 2. Prof. Burdzy (처음 부탁)
+
+**Subject:** Recommendation request from a former student (Seongjae Kim)
+
+Dear Professor Burdzy,
+
+My name is Seongjae (Jae) Kim. I took your [과목 번호/이름] in [분기/연도]. [1줄: 수업에서 기억나는 것 하나 — 예: 성적, 질문하러 간 것, 과제. 사실만]
+
+I'm applying to transfer for Fall 2027 to Columbia School of General Studies (deadline **January 15**) and NYU (**March 1**), and I'd be honored if you could write me a recommendation.
+
+I'm currently on leave from UW for military service in Korea. I can send my transcript, resume, and a short note about your class to make it easier. If you're not able to, I completely understand.
+
+Thank you for your time,
+Seongjae (Jae) Kim
+[UW 학번/이메일]
+
+---
+
+## 보낸 뒤
+- 답 오면: 요약 1장 (Brown 이후 한 일, 이 수업에서 한 것) + 학교 링크 보내기
+- 학교 포털에 추천인 이메일 등록 → 학교가 링크를 보냄. GS 포털 등록은 12월 안에
+- 1/8쯤 정중하게 한 번 리마인드
+- 기록: 보낸 날짜·답 온 날짜만 여기 적기
