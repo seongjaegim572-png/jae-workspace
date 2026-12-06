@@ -21,7 +21,7 @@ Dear Professor Handwerk,
 
 I hope you're doing well. This is Seongjae (Jae) Kim. I took your Contemporary Literature class in Winter 2024 and studied abroad in Paris with you in Autumn 2024.
 
-Thank you again for writing my recommendation for Brown last year. It didn't work out, but I'm applying again, and I'd be grateful if you could write for me one more time.
+Thank you again for writing my recommendation for Brown in 2024. It didn't work out, but I'm applying again, and I'd be grateful if you could write for me one more time.
 
 I'm applying to transfer for Fall 2027:
 - Columbia School of General Studies – I'm aiming for **January 15**
@@ -45,7 +45,7 @@ Dear Professor Burdzy,
 
 I hope you're doing well. This is Seongjae (Jae) Kim. I took your Math 125 (Calculus) class in Winter 2024.
 
-Thank you again for writing my recommendation for Brown last year. It didn't work out, but I'm applying again, and I'd be grateful if you could write for me one more time.
+Thank you again for writing my recommendation for Brown in 2024. It didn't work out, but I'm applying again, and I'd be grateful if you could write for me one more time.
 
 I'm applying to transfer for Fall 2027:
 - Columbia School of General Studies – I'm aiming for **January 15**
