@@ -4,7 +4,7 @@
 - Source: Google and YouTube autocomplete. Prefixes: "how to say in korean", "how do you say in korean", "in korean how to say", "korean for" + a to z
 - About 2,000 suggestions → 393 phrases. Score = sum of (10 - position) across every list it appeared in. Higher = shows up more and higher.
 - Not exact search counts. Instagram and TikTok not checked.
-- Script: re-run to refresh (same method).
+- Script: `korean_phrase_autocomplete.py` in this folder. Re-run to refresh.
 
 | # | Phrase | Score | Seen on |
 |---|---|---|---|
