@@ -1,6 +1,7 @@
 # 추천서 부탁 메일 (초안) — 2026-12-06
 
 상태: **초안**. 보내는 건 Jae가 직접. 12/13까지.
+첨부: 최신 이력서 PDF + `2026-12-06-since-brown-update.md` (1장, PDF로)
 `[ ]` 칸은 Jae만 아는 사실 → 채우고 보내기. 모르는 건 지어내지 않았음.
 
 교수 페이지 확인 (12-06): 둘 다 UW 현직 Professor로 나옴. 이메일은 각 교수 페이지에 공개.
@@ -23,9 +24,9 @@ I'm applying to transfer for Fall 2027:
 - Columbia School of General Studies – I'm aiming for **January 15**
 - NYU (Clive Davis Institute of Recorded Music) – **March 1**
 
-Since then, I've been serving in the Korean military as an English linguist, and I've kept making music and content. [1~2줄: Brown 이후 달라진 것, 직접 쓰기]
+Since then, [군 복무 1줄: 보낼 때 직접], and I've kept making music and content. [1~2줄: Brown 이후 달라진 것, 직접 쓰기]
 
-If you're able to, I can send a short summary of what I've done since last year, my essay drafts, and the submission links from each school. If the timing doesn't work, I completely understand.
+A lot has changed since 2024, so I've attached my updated resume and a one-page summary. My portfolio is here: [웹사이트 링크]. If you're able to write, I'll send the submission links from each school. If the timing doesn't work, I completely understand.
 
 Thank you,
 Seongjae (Jae) Kim
@@ -47,9 +48,9 @@ I'm applying to transfer for Fall 2027:
 - Columbia School of General Studies – I'm aiming for **January 15**
 - NYU (Clive Davis Institute of Recorded Music) – **March 1**
 
-I'm currently on leave from UW for military service in Korea, working as an English linguist. [1줄: Brown 이후 달라진 것, 직접 쓰기]
+I'm currently on leave from UW. [군 복무 1줄: 보낼 때 직접] [1줄: Brown 이후 달라진 것, 직접 쓰기]
 
-If you're able to, I can send my transcript, a short summary of what I've done since last year, and the submission links from each school. If the timing doesn't work, I completely understand.
+A lot has changed since 2024, so I've attached my updated resume and a one-page summary. My portfolio is here: [웹사이트 링크]. If you're able to write, I'll send the submission links from each school. If the timing doesn't work, I completely understand.
 
 Thank you,
 Seongjae (Jae) Kim
