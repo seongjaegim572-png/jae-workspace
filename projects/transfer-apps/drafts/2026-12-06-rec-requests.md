@@ -3,6 +3,9 @@
 상태: **초안**. 보내는 건 Jae가 직접. 12/13까지.
 첨부: 최신 이력서 PDF + `2026-12-06-since-brown-update.md` (1장, PDF로)
 `[ ]` 칸은 Jae만 아는 사실 → 채우고 보내기. 모르는 건 지어내지 않았음.
+- 군 경력 줄: 이력서 수준이면 넣어도 됨 (Jae, 12-06). 더 자세한 군 정보는 여전히 안 넣음.
+- 보내는 주소: Gmail (UW 메일은 비활성일 수 있음)
+- 확인 대기: 수업 첫날 내 곡을 틀어 주신 교수님이 누구인지 → 그분 메일에 한 줄 추가
 
 교수 페이지 확인 (12-06): 둘 다 UW 현직 Professor로 나옴. 이메일은 각 교수 페이지에 공개.
 - Burdzy (Math): https://sites.math.washington.edu//~burdzy/
@@ -24,13 +27,13 @@ I'm applying to transfer for Fall 2027:
 - Columbia School of General Studies – I'm aiming for **January 15**
 - NYU (Clive Davis Institute of Recorded Music) – **March 1**
 
-Since then, [군 복무 1줄: 보낼 때 직접], and I've kept making music and content. [1~2줄: Brown 이후 달라진 것, 직접 쓰기]
+Since then, I've been serving in the Republic of Korea Air Force as an English linguist, doing Korean–English translation and interpretation, and building more professional experience. Being away from school for a while made me feel that Columbia's School of General Studies could be a good fit for me. I'm also still making music.
 
 A lot has changed since 2024, so I've attached my updated resume and a one-page summary. My portfolio is here: https://jae-kim-haa-portfolio.seong-jae-kim.chatgpt.site/. If you're able to write, I'll send the submission links from each school. If the timing doesn't work, I completely understand.
 
 Thank you,
 Seongjae (Jae) Kim
-[UW 학번/이메일]
+UW email (may be inactive): jaekim02@uw.edu
 
 ---
 
@@ -48,13 +51,13 @@ I'm applying to transfer for Fall 2027:
 - Columbia School of General Studies – I'm aiming for **January 15**
 - NYU (Clive Davis Institute of Recorded Music) – **March 1**
 
-I'm currently on leave from UW. [군 복무 1줄: 보낼 때 직접] [1줄: Brown 이후 달라진 것, 직접 쓰기]
+I'm currently on leave from UW, serving in the Republic of Korea Air Force as an English linguist, doing Korean–English translation and interpretation. Being away from school for a while made me feel that Columbia's School of General Studies could be a good fit for me.
 
 A lot has changed since 2024, so I've attached my updated resume and a one-page summary. My portfolio is here: https://jae-kim-haa-portfolio.seong-jae-kim.chatgpt.site/. If you're able to write, I'll send the submission links from each school. If the timing doesn't work, I completely understand.
 
 Thank you,
 Seongjae (Jae) Kim
-[UW 학번/이메일]
+UW email (may be inactive): jaekim02@uw.edu
 
 ---
 

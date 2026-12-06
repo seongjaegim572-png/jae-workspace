@@ -2,7 +2,7 @@
 
 상태: **초안**. 추천서 부탁 메일에 붙일 1장. 두 교수님께 같은 내용.
 출처: Jae 이력서 (12-06 이미지) + 저장소에서 확인한 것만. 지어낸 내용 없음.
-군 경력 세부는 저장소 규칙상 여기 안 씀 → 이력서에 있으니 "see resume"로 대신.
+군 경력: 이력서 수준 한 줄만 (Jae 허락, 12-06).
 `[ ]` = Jae가 채우거나 고를 곳.
 
 ---
@@ -10,7 +10,7 @@
 **Seongjae (Jae) Kim — Update since my Brown application (2024 → 2026)**
 
 **Applying to:** Columbia School of General Studies (Jan 15) and NYU Clive Davis Institute of Recorded Music (Mar 1), for Fall 2027.
-**Why now:** [1–2줄, Jae 직접. 예: 무엇을 배우고 싶은지, 왜 뉴욕인지]
+**Why now:** Time away from school while serving has given me more professional experience, and made me feel that Columbia GS could be a good fit. I'm still making music, and I want to keep growing as an artist and producer.
 
 **Academics**
 - UW GPA 3.75; Dean's List Winter 2024 and Autumn 2024
@@ -29,7 +29,7 @@
 - Designed, built, and launched the clinic's 6-page website in 4 days with Claude Code (Nov 2026), cutting yearly web cost by about 90%
 
 **Service**
-- [군 경력 1줄: 보낼 때 이력서에서 복사. 저장소엔 안 씀]
+- Republic of Korea Air Force (2025–present): English linguist, Korean–English translation and interpretation for ROK–U.S. coordination; peer-support airman for about 50 airmen
 
 **Links**
 - Portfolio website: https://jae-kim-haa-portfolio.seong-jae-kim.chatgpt.site/
