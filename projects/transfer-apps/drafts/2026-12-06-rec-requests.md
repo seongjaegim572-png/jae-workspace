@@ -16,7 +16,7 @@
 
 Dear Professor Handwerk,
 
-I hope you're doing well. This is Seongjae (Jae) Kim. I took your [과목 이름] in [분기/연도] and went to Paris with you in Autumn 2024.
+I hope you're doing well. This is Seongjae (Jae) Kim. I took your Contemporary Literature class in Winter 2024 and studied abroad in Paris with you in Autumn 2024.
 
 Thank you again for writing my recommendation for Brown last year. It didn't work out, but I'm applying again, and I'd be grateful if you could write for me one more time.
 
@@ -40,7 +40,7 @@ Seongjae (Jae) Kim
 
 Dear Professor Burdzy,
 
-I hope you're doing well. This is Seongjae (Jae) Kim. I took your [과목 번호/이름] in [분기/연도].
+I hope you're doing well. This is Seongjae (Jae) Kim. I took your Math 125 (Calculus) class in Winter 2024.
 
 Thank you again for writing my recommendation for Brown last year. It didn't work out, but I'm applying again, and I'd be grateful if you could write for me one more time.
 
