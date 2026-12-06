@@ -29,7 +29,7 @@ Subject: NYU 편입을 준비하는 음악가 김성재입니다
 > Threads에서 교수님을 팔로우하며 글을 꾸준히 읽어 온 김성재(Jae Kim)입니다.
 >
 > 2027년 가을 NYU 편입(Clive Davis Institute)에 지원하려고 준비하면서, 꼭 한번 연락드리고 싶었습니다.
-> 제 꿈은 제 음악으로 세계 투어를 하는 것입니다. NYU에는 Maggie Rogers, Cafuné, Audrey Nuna처럼
+> 제 꿈은 제 음악으로 세계 투어를 하는 것입니다. NYU에는 Lauv, Maggie Rogers, Cafuné, Audrey Nuna처럼
 > 학교에서 만든 곡으로 일찍 세상에 나간 음악가들이 많고, 저도 그 길을 가고 싶습니다.
 >
 > 말보다 지금까지 만든 것을 보여 드리는 게 맞다고 생각해 세 가지만 적습니다.
@@ -56,7 +56,7 @@ Options for the blank (suggestions only, Jae picks or writes his own):
 Facts used: Threads follow, NYU Clive Davis plan, world tour dream (Jae, 12-06);
 alumni list from the NYU essay Google Doc (Maggie Rogers, Cafuné, Audrey Nuna —
 confirmed there). 232,536 Spotify streams in 2024 with no label (same doc), 2 Reels
-over 1M, clinic site/SNS. Lauv left out: still unconfirmed in `drafts/2026-11-15-nyu-why-essay.md`.
+over 1M, clinic site/SNS. Lauv added 12-06: Steinhardt Music Technology grad (Jae checked, Wikipedia).
 Military details left out on purpose (repo rule).
 
 ## Next (plan)
