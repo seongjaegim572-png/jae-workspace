@@ -33,19 +33,25 @@ Seongjae (Jae) Kim
 
 ---
 
-## 2. Prof. Burdzy (처음 부탁)
+## 2. Prof. Burdzy (이미 Brown 추천서 써 주심 → 업데이트 부탁)
 
-**Subject:** Recommendation request from a former student (Seongjae Kim)
+**Subject:** Recommendation request – transfer to NYU and Columbia (Seongjae Kim)
 
 Dear Professor Burdzy,
 
-My name is Seongjae (Jae) Kim. I took your [과목 번호/이름] in [분기/연도]. [1줄: 수업에서 기억나는 것 하나 — 예: 성적, 질문하러 간 것, 과제. 사실만]
+I hope you're doing well. This is Seongjae (Jae) Kim. I took your [과목 번호/이름] in [분기/연도].
 
-I'm applying to transfer for Fall 2027 to Columbia School of General Studies (deadline **January 15**) and NYU (**March 1**), and I'd be honored if you could write me a recommendation.
+Thank you again for writing my recommendation for Brown last year. It didn't work out, but I'm applying again, and I'd be grateful if you could write for me one more time.
 
-I'm currently on leave from UW for military service in Korea. I can send my transcript, resume, and a short note about your class to make it easier. If you're not able to, I completely understand.
+I'm applying to transfer for Fall 2027:
+- Columbia School of General Studies – I'm aiming for **January 15**
+- NYU (Clive Davis Institute of Recorded Music) – **March 1**
 
-Thank you for your time,
+I'm currently on leave from UW for military service in Korea, working as an English linguist. [1줄: Brown 이후 달라진 것, 직접 쓰기]
+
+If you're able to, I can send my transcript, a short summary of what I've done since last year, and the submission links from each school. If the timing doesn't work, I completely understand.
+
+Thank you,
 Seongjae (Jae) Kim
 [UW 학번/이메일]
 
