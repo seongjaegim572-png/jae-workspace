@@ -14,4 +14,4 @@
 ## 나중에 채울 것
 - 음악 인스타:
 - Spotify (82 Jae):
-- 포트폴리오 / 웹사이트:
+- 포트폴리오 / 웹사이트: https://jae-kim-haa-portfolio.seong-jae-kim.chatgpt.site/ (Jae 확인 12-06)

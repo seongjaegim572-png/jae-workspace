@@ -26,7 +26,7 @@ I'm applying to transfer for Fall 2027:
 
 Since then, [군 복무 1줄: 보낼 때 직접], and I've kept making music and content. [1~2줄: Brown 이후 달라진 것, 직접 쓰기]
 
-A lot has changed since 2024, so I've attached my updated resume and a one-page summary. My portfolio is here: [웹사이트 링크]. If you're able to write, I'll send the submission links from each school. If the timing doesn't work, I completely understand.
+A lot has changed since 2024, so I've attached my updated resume and a one-page summary. My portfolio is here: https://jae-kim-haa-portfolio.seong-jae-kim.chatgpt.site/. If you're able to write, I'll send the submission links from each school. If the timing doesn't work, I completely understand.
 
 Thank you,
 Seongjae (Jae) Kim
@@ -50,7 +50,7 @@ I'm applying to transfer for Fall 2027:
 
 I'm currently on leave from UW. [군 복무 1줄: 보낼 때 직접] [1줄: Brown 이후 달라진 것, 직접 쓰기]
 
-A lot has changed since 2024, so I've attached my updated resume and a one-page summary. My portfolio is here: [웹사이트 링크]. If you're able to write, I'll send the submission links from each school. If the timing doesn't work, I completely understand.
+A lot has changed since 2024, so I've attached my updated resume and a one-page summary. My portfolio is here: https://jae-kim-haa-portfolio.seong-jae-kim.chatgpt.site/. If you're able to write, I'll send the submission links from each school. If the timing doesn't work, I completely understand.
 
 Thank you,
 Seongjae (Jae) Kim
