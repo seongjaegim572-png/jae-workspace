@@ -62,6 +62,15 @@ Existing drafts (`drafts/2026-11-15-nyu-*.md`) can feed #1 and #5.
 - [ ] gs.columbia.edu/content/how-apply: English exemption wording + SAT rule
 - [ ] nyu.edu transfer page: number of recs, transcript rules, English test for transfers
 
+## 6. From Gemini's YouTube review (36 videos, 2026-12-07): only what applies here
+Most of it covers community college → UC, the Ivies, and financial aid, so it doesn't apply to GS or NYU. Kept:
+- **Ask the registrar for a transfer credit analysis before paying any deposit.** CDI accepts max 48 credits, so know how many count first.
+- **Collect English syllabi now** for every course (UW, Paris program, Korea Univ summer). Credit reviews ask for them.
+- **F-1 visa social media check**: since June 2025, applicants are asked to make their social accounts public. Review your public accounts before the visa interview. (Video claim, not checked on state.gov.)
+- **Reply to the enrollment confirmation email right away** after admission. One video shows an admission lost by missing it.
+- Not enrolled in the US now → likely a **new (initial) I-20**, not a SEVIS transfer. Unverified; ask the NYU/Columbia international office after admission.
+- Video stat: NYU transfer ~40% vs first-year ~13%. That matches NYU's fall 2025 data (38.6%). "Columbia transfer 10–15%" means Columbia College, **not GS**.
+
 ## Sources
 - GS How to Apply: https://www.gs.columbia.edu/content/how-apply
 - GS undergraduate admissions: https://www.gs.columbia.edu/content/gs-undergraduate-admissions
