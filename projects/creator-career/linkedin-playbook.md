@@ -69,3 +69,16 @@ DM rule (from Krause #16 in Gemini list): 1st-degree only, short, 1 question, no
 - Retrieval paper: https://arxiv.org/html/2510.14223v1 ; 360Brew paper: https://export.arxiv.org/pdf/2501.16450
 - Recruiter search basics: https://jobrise.io/en/blog/how-recruiters-search-linkedin-2026/ , https://www.coursera.org/articles/how-to-let-recruiters-know-youre-open-on-linkedin
 - Gemini's 30-video report (pasted by Jae 2026-12-08), not stored here.
+
+## 7. Profile audit from Jae's screenshots (2026-12-08)
+Seen: Languages, Test scores, Honors, Publications, Skills, Projects, Licenses, Education, AIESEC. **Not seen yet:** photo, banner, headline, About, Featured, top Experience entries.
+
+Fix in this order (biggest effect first):
+1. **Skills order**: top 4 now = English Translation, Korean Translation, Marketing, MIDI. Set "Top skills" (in About) to: Growth Marketing, Social Media Marketing, Content Strategy, Music Production, English–Korean Translation.
+2. **AIESEC**: change "Full-time" → Part-time (student org). Rewrite in past tense ("Interviewed… recommended…"), add 1 number if Jae knows it (people interviewed / placed).
+3. **Languages**: English → "Full professional proficiency" (TOEFL 108, interpreter work). French Duolingo 19: remove the score, keep "Elementary".
+4. **Licenses**: delete expired Duolingo cert (2022–2024). Hide low-signal ones (Budgeting in Real Life, Learning How to Learn) so 6 → 2–3.
+5. **Honors**: add Dean's List Autumn 2024 (in transcript summary).
+6. **Education**: UW → add "On leave for military service". Smugglers Academy: cut to 2 lines. Bellevue Christian: remove the personal-belief sentence and track PRs; keep Math Team 3rd place ×3 and Choir. Canute HS: keep 1 line (exchange student + state champion) or remove.
+7. **Publications/Projects**: Loneliness Epidemic description: put the result first (streams, platforms), then the why. Projects collage: replace with album cover + Spotify link.
+8. **Add Experience** (if missing): "Independent Artist & Producer, 82 Jae (2024–Present)" and the clinic marketing role (bullets in `2026-11-14-resume-and-creatus-update.md`).
