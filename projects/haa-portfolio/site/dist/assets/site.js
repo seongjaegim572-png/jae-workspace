@@ -45,12 +45,50 @@
     ];
     const container = document.getElementById('sibyl-ideas');
     container.replaceChildren();
-    bodies.forEach((body,index) => {
-      const card = document.createElement('div');card.className = 'sample-idea';
-      const strong = document.createElement('strong');strong.textContent = t(`sibyl.plan.steps.${index+1}`);
+    const addCard = (title,body,extra) => {
+      const card = document.createElement('div');card.className = extra ? `sample-idea ${extra}` : 'sample-idea';
+      const strong = document.createElement('strong');strong.textContent = title;
       const p = document.createElement('span');p.textContent = body;
       card.append(strong,p);container.append(card);
-    });
+    };
+    const diagnosis = diagnose(inputs.numbers);
+    if (diagnosis) {
+      const pct = value => value === null ? '—' : `${(value*100).toFixed(1)}%`;
+      const rates = t('sibyl.diag.rates',{visit:pct(diagnosis.rates.visit),follow:pct(diagnosis.rates.follow),save:pct(diagnosis.rates.save)});
+      addCard(t('sibyl.diag.title'),`${rates} ${t(`sibyl.diag.${diagnosis.weakest}`)} ${t('sibyl.diag.note')}`,'diagnosis');
+    }
+    bodies.forEach((body,index) => addCard(t(`sibyl.plan.steps.${index+1}`),body));
+    const cta = document.getElementById('sibyl-cta');
+    if (cta) {
+      const n = inputs.numbers || {};
+      const show = value => value === null || value === undefined ? '—' : String(value);
+      const lines = [`Artist: ${inputs.name}`,`Genre: ${inputs.genre}`,`Goal: ${inputs.goal}`,`Platform: ${inputs.platform}`,`Views: ${show(n.views)}`,`Profile visits: ${show(n.visits)}`,`Follows: ${show(n.follows)}`,`Saves: ${show(n.saves)}`,'','Link to the post:',''];
+      cta.setAttribute('href',`mailto:seongjaegim572@gmail.com?subject=${encodeURIComponent(t('sibyl.cta.subject'))}&body=${encodeURIComponent(lines.join('\n'))}`);
+    }
+  };
+  // Funnel check: views -> profile visits -> follows, plus saves per view.
+  // The lines below are rough demo assumptions, not industry benchmarks.
+  const LINES = {visit:0.01, follow:0.10, save:0.01};
+  const diagnose = numbers => {
+    if (!numbers || !(numbers.views > 0)) return null;
+    const {views,visits,follows,saves} = numbers;
+    const rates = {
+      visit: visits === null ? null : visits / views,
+      follow: follows === null || !(visits > 0) ? null : follows / visits,
+      save: saves === null ? null : saves / views
+    };
+    const scored = Object.entries(rates).filter(([,rate]) => rate !== null).map(([step,rate]) => [step, rate / LINES[step]]);
+    if (!scored.length) return null;
+    scored.sort((a,b) => a[1] - b[1]);
+    const [step,score] = scored[0];
+    const names = {visit:'hook',follow:'profile',save:'save'};
+    return {rates, weakest: score < 1 ? names[step] : 'scale'};
+  };
+  const readNumber = id => {
+    const raw = document.getElementById(id)?.value;
+    if (raw === undefined || raw === null || String(raw).trim() === '') return null;
+    const value = Math.floor(Number(raw));
+    return Number.isFinite(value) && value >= 0 ? value : null;
   };
   form.addEventListener('submit', event => {
     event.preventDefault();
@@ -59,7 +97,8 @@
       name:document.getElementById('artist').value.trim() || window.portfolioI18n?.t('sibyl.form.default_artist_name') || window.PORTFOLIO_I18N?.source['sibyl.form.default_artist_name'],
       genre:document.getElementById('genre').value,
       goal:document.getElementById('goal').value,
-      platform:document.getElementById('platform').value
+      platform:document.getElementById('platform').value,
+      numbers:{views:readNumber('views'),visits:readNumber('visits'),follows:readNumber('follows'),saves:readNumber('saves')}
     };
     renderPlan(lastInputs);
     const result = document.getElementById('sibyl-result');result.hidden = false;

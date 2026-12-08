@@ -418,5 +418,21 @@
   "machine.language": "Language",
   "machine.updated": "Content revision",
   "machine.profile": "Portfolio",
-  "machine.contact": "Public profiles and contact"
+  "machine.contact": "Public profiles and contact",
+  "sibyl.numbers.legend": "YOUR LAST POST (OPTIONAL)",
+  "sibyl.numbers.hint": "Copy these from your app's post insights. Sibyl finds the weakest step and picks one test for it.",
+  "sibyl.numbers.views": "VIEWS",
+  "sibyl.numbers.visits": "PROFILE VISITS",
+  "sibyl.numbers.follows": "NEW FOLLOWS",
+  "sibyl.numbers.saves": "SAVES",
+  "sibyl.diag.title": "00 · What your numbers say",
+  "sibyl.diag.rates": "Profile visits: {visit} of views. Follows: {follow} of visits. Saves: {save} of views.",
+  "sibyl.diag.hook": "Weakest step: people watch but don't tap your name. Test: say who you are in the first 2 seconds and give one reason to open your profile.",
+  "sibyl.diag.profile": "Weakest step: people visit your profile but don't follow. Test: pin your 3 best posts and make the first bio line say what you make.",
+  "sibyl.diag.save": "Weakest step: people see the post but don't save it. Test: open with the song's best 7 seconds and say why it's worth coming back to.",
+  "sibyl.diag.scale": "No step falls below this demo's rough lines. Test: post 3 versions of the same idea with different first lines and keep the winner.",
+  "sibyl.diag.note": "(Rough lines used by this demo, not industry benchmarks: 1% visits, 10% follows, 1% saves.)",
+  "sibyl.cta.text": "Want a plan made by hand? Send me your numbers and a link to the post. I'll reply with one test for next week.",
+  "sibyl.cta.button": "Email Jae your numbers ↗",
+  "sibyl.cta.subject": "Sibyl plan request"
 }

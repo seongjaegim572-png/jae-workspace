@@ -418,5 +418,21 @@
   "machine.language": "言語",
   "machine.updated": "コンテンツのバージョン",
   "machine.profile": "ポートフォリオ",
-  "machine.contact": "公開プロフィール・連絡先"
+  "machine.contact": "公開プロフィール・連絡先",
+  "sibyl.numbers.legend": "直近の投稿（任意）",
+  "sibyl.numbers.hint": "アプリの投稿インサイトからそのまま入力してください。Sibylが一番弱いステップを見つけ、それに合うテストを1つ選びます。",
+  "sibyl.numbers.views": "再生数",
+  "sibyl.numbers.visits": "プロフィールへのアクセス",
+  "sibyl.numbers.follows": "新規フォロー",
+  "sibyl.numbers.saves": "保存数",
+  "sibyl.diag.title": "00 · 数字が示していること",
+  "sibyl.diag.rates": "プロフィールアクセス：再生数の{visit}。フォロー：アクセスの{follow}。保存：再生数の{save}。",
+  "sibyl.diag.hook": "一番弱いステップ：見てはいるが、名前をタップしていません。テスト：最初の2秒で自分が誰かを伝え、プロフィールを開く理由を1つ示しましょう。",
+  "sibyl.diag.profile": "一番弱いステップ：プロフィールには来るが、フォローしません。テスト：ベスト投稿3つを固定し、プロフィール文の1行目で何を作っているかを伝えましょう。",
+  "sibyl.diag.save": "一番弱いステップ：投稿は見られるが、保存されません。テスト：曲の一番いい7秒から始め、また聴きに来る理由を伝えましょう。",
+  "sibyl.diag.scale": "このデモの目安を下回るステップはありません。テスト：同じアイデアを1行目だけ変えて3回投稿し、一番よかったものを残しましょう。",
+  "sibyl.diag.note": "（このデモの大まかな目安で、業界基準ではありません：アクセス1%、フォロー10%、保存1%。）",
+  "sibyl.cta.text": "手作りのプランがほしいですか？数字と投稿のリンクを送ってください。来週試せるテストを1つ返信します。",
+  "sibyl.cta.button": "Jaeに数字を送る ↗",
+  "sibyl.cta.subject": "Sibylプランのリクエスト"
 }

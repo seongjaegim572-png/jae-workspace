@@ -246,3 +246,5 @@ html:has(#theme-toggle:checked) ::selection{background:#42668f;color:#fff}
 .suno-video figcaption p{font-size:16px;margin:6px 0 0}
 .suno-video .instagram-media,.suno-video iframe{min-width:0!important;max-width:100%!important;width:100%!important;margin:0!important}
 .suno-video-original{margin-top:17px;font-size:14px}
+.numbers-set{border:1px dashed #b7c7db;border-radius:10px;padding:16px;margin:16px 0 0;min-width:0}.numbers-set legend{font:11px var(--mono);color:#425d82;padding:0 6px}.case-main .numbers-set p.notice{margin:0 0 12px;font-size:11px;line-height:1.7}.sibyl-cta{margin-top:18px;padding-top:16px;border-top:1px solid #c1cede}.sibyl-cta p{font-size:14px;line-height:1.65;margin:0 0 12px}.sample-idea.diagnosis{border-left:4px solid var(--accent)}
+html:has(#theme-toggle:checked) .numbers-set{border-color:#536988}html:has(#theme-toggle:checked) .numbers-set legend{color:var(--muted)}html:has(#theme-toggle:checked) .sibyl-cta{border-color:#536988}
