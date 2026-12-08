@@ -418,5 +418,21 @@
   "machine.language": "Idioma",
   "machine.updated": "Versión del contenido",
   "machine.profile": "Portafolio",
-  "machine.contact": "Perfiles públicos y contacto"
+  "machine.contact": "Perfiles públicos y contacto",
+  "sibyl.numbers.legend": "TU ÚLTIMA PUBLICACIÓN (OPCIONAL)",
+  "sibyl.numbers.hint": "Cópialos de las estadísticas de la publicación en tu app. Sibyl encuentra el paso más débil y elige una prueba para él.",
+  "sibyl.numbers.views": "VISUALIZACIONES",
+  "sibyl.numbers.visits": "VISITAS AL PERFIL",
+  "sibyl.numbers.follows": "NUEVOS SEGUIDORES",
+  "sibyl.numbers.saves": "GUARDADOS",
+  "sibyl.diag.title": "00 · Lo que dicen tus números",
+  "sibyl.diag.rates": "Visitas al perfil: {visit} de las visualizaciones. Seguidores: {follow} de las visitas. Guardados: {save} de las visualizaciones.",
+  "sibyl.diag.hook": "Paso más débil: la gente mira pero no toca tu nombre. Prueba: di quién eres en los primeros 2 segundos y da una razón para abrir tu perfil.",
+  "sibyl.diag.profile": "Paso más débil: la gente visita tu perfil pero no te sigue. Prueba: fija tus 3 mejores publicaciones y haz que la primera línea de tu biografía diga qué haces.",
+  "sibyl.diag.save": "Paso más débil: la gente ve la publicación pero no la guarda. Prueba: empieza con los mejores 7 segundos de la canción y di por qué vale la pena volver.",
+  "sibyl.diag.scale": "Ningún paso queda por debajo de las líneas aproximadas de esta demo. Prueba: publica 3 versiones de la misma idea con distintas primeras líneas y quédate con la ganadora.",
+  "sibyl.diag.note": "(Líneas aproximadas de esta demo, no referencias del sector: 1 % visitas, 10 % seguidores, 1 % guardados.)",
+  "sibyl.cta.text": "¿Quieres un plan hecho a mano? Envíame tus números y el enlace a la publicación. Te responderé con una prueba para la próxima semana.",
+  "sibyl.cta.button": "Envía tus números a Jae ↗",
+  "sibyl.cta.subject": "Solicitud de plan Sibyl"
 }

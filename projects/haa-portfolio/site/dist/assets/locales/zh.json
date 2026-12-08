@@ -418,5 +418,21 @@
   "machine.language": "语言",
   "machine.updated": "内容版本",
   "machine.profile": "作品集",
-  "machine.contact": "公开个人资料与联系方式"
+  "machine.contact": "公开个人资料与联系方式",
+  "sibyl.numbers.legend": "你最近的一条帖子（可选）",
+  "sibyl.numbers.hint": "从应用的帖子数据中照抄即可。Sibyl 会找出最薄弱的环节，并为它挑选一个测试。",
+  "sibyl.numbers.views": "播放量",
+  "sibyl.numbers.visits": "主页访问",
+  "sibyl.numbers.follows": "新增关注",
+  "sibyl.numbers.saves": "收藏",
+  "sibyl.diag.title": "00 · 你的数据说明了什么",
+  "sibyl.diag.rates": "主页访问：占播放量的 {visit}。关注：占访问的 {follow}。收藏：占播放量的 {save}。",
+  "sibyl.diag.hook": "最薄弱的环节：大家看了，但没有点你的名字。测试：在前 2 秒说清你是谁，并给出一个打开主页的理由。",
+  "sibyl.diag.profile": "最薄弱的环节：大家来了主页，却没有关注。测试：置顶你最好的 3 条帖子，并让简介第一行写清你做什么音乐。",
+  "sibyl.diag.save": "最薄弱的环节：大家看了帖子，但没有收藏。测试：用歌曲最好的 7 秒开场，并说明为什么值得再来听。",
+  "sibyl.diag.scale": "没有哪个环节低于本演示的粗略基准。测试：同一个创意换 3 种开头各发一次，保留表现最好的那个。",
+  "sibyl.diag.note": "（本演示使用的粗略基准，并非行业标准：访问 1%、关注 10%、收藏 1%。）",
+  "sibyl.cta.text": "想要一份手工制定的计划吗？把你的数据和帖子链接发给我，我会回复一个下周可以做的测试。",
+  "sibyl.cta.button": "把数据发给 Jae ↗",
+  "sibyl.cta.subject": "Sibyl 计划申请"
 }

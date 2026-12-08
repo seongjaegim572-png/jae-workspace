@@ -418,5 +418,21 @@
   "machine.language": "언어",
   "machine.updated": "콘텐츠 버전",
   "machine.profile": "포트폴리오",
-  "machine.contact": "공개 프로필 및 연락처"
+  "machine.contact": "공개 프로필 및 연락처",
+  "sibyl.numbers.legend": "최근 게시물 숫자 (선택)",
+  "sibyl.numbers.hint": "앱의 게시물 인사이트에서 그대로 옮겨 적으세요. Sibyl이 가장 약한 단계를 찾고, 그 단계에 맞는 테스트 하나를 골라 줍니다.",
+  "sibyl.numbers.views": "조회수",
+  "sibyl.numbers.visits": "프로필 방문",
+  "sibyl.numbers.follows": "새 팔로우",
+  "sibyl.numbers.saves": "저장",
+  "sibyl.diag.title": "00 · 숫자가 말해 주는 것",
+  "sibyl.diag.rates": "프로필 방문: 조회수의 {visit}. 팔로우: 방문의 {follow}. 저장: 조회수의 {save}.",
+  "sibyl.diag.hook": "가장 약한 단계: 보긴 보는데 이름을 누르지 않습니다. 테스트: 첫 2초 안에 내가 누구인지 말하고, 프로필을 열 이유 하나를 주세요.",
+  "sibyl.diag.profile": "가장 약한 단계: 프로필엔 오는데 팔로우하지 않습니다. 테스트: 가장 좋은 게시물 3개를 고정하고, 소개 첫 줄에 무엇을 만드는지 적으세요.",
+  "sibyl.diag.save": "가장 약한 단계: 게시물은 보지만 저장하지 않습니다. 테스트: 곡의 가장 좋은 7초로 시작하고, 다시 들을 이유를 말해 주세요.",
+  "sibyl.diag.scale": "이 데모의 기준선보다 낮은 단계가 없습니다. 테스트: 같은 아이디어를 첫 문장만 바꿔 3번 올리고, 가장 잘 된 것을 남기세요.",
+  "sibyl.diag.note": "(이 데모가 쓰는 대략적인 기준선이며 업계 기준이 아닙니다: 방문 1%, 팔로우 10%, 저장 1%.)",
+  "sibyl.cta.text": "직접 만든 계획을 받고 싶나요? 숫자와 게시물 링크를 보내 주세요. 다음 주에 해 볼 테스트 하나로 답장할게요.",
+  "sibyl.cta.button": "Jae에게 숫자 보내기 ↗",
+  "sibyl.cta.subject": "Sibyl 계획 요청"
 }
