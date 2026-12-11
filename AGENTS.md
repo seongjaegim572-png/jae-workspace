@@ -7,6 +7,7 @@
 1. `CLAUDE.md`: 작업 규칙 (말하는 방식, 하지 않는 일, 저장소에 넣지 않는 것)
 2. `notes/coach.md`: Jae 코치 규칙, 주간 스코어보드, 숨은 욕구 가설
 3. `notes/weekly/`의 가장 최근 파일: 지난주 리뷰
+4. `notes/agents/README.md`: 어떤 AI가 무슨 일을 맡는지, 결과를 어떻게 돌려주는지 (RESULT 형식은 `notes/agents/context.md`)
 
 핵심만 다시 적으면:
 - Jae가 쓴 언어로, 쉽고 짧게 답한다.

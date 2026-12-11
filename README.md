@@ -6,6 +6,7 @@ Jae가 Claude Code와 함께 일하는 공간이에요.
 - `projects/` — 진행 중인 프로젝트
 - `notes/` — 메모와 아이디어
 - `CLAUDE.md` — Claude가 지키는 규칙
+- `notes/agents/` — 여러 AI(Claude, Duet, ChatGPT, Muse, Pickle)에게 일을 나눠 주는 곳
 
 ## 사용법
 1. Claude Code에서 이 저장소를 열어요.
