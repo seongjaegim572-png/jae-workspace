@@ -47,18 +47,26 @@ Not sure? Default to **Claude Code**, and it will route it.
 1. Open `log.md`. Anything "Waiting" for more than 7 days? Close it or re-assign it.
 2. Did any agent learn something new about you (new goal, new decision)?
    → tell Claude Code, it updates `context.md`.
-3. Re-paste the new `context.md` into each agent's memory / custom instructions
-   (only if it changed — the "Last update" date tells you).
+3. Agents with GitHub read the new version on their own. Re-paste only into agents without GitHub
+   (only if the Public part changed — the "Last update" date tells you).
 4. Add the numbers to your weekly review in `notes/weekly/`.
 
-## Where each agent keeps the context
-| Agent | Where to put `context.md` |
-|---|---|
-| Claude Code | Reads the repo itself. Nothing to do |
-| Claude Duet | Paste into the first message of each task, or its instructions/memory |
-| ChatGPT | Settings → Personalization (custom instructions / memory), or GitHub connector to this repo |
-| Meta Muse | Paste at the start of the task |
-| Pickle | Its memory / owner rules. Only the "Public" part (see `context.md`) |
+## Sync: link, don't paste
+GitHub is the sync. Agents that can reach it get a **pointer**, not a copy, so they always read the latest.
+Put this once in their custom instructions / memory:
+
+> Before every task, read `AGENTS.md` and `notes/agents/context.md` in my GitHub repo
+> `seongjaegim572-png/jae-workspace` (main branch). That is my latest info. It beats anything you remember.
+
+| Agent | GitHub? | How it syncs |
+|---|---|---|
+| Claude Code | Yes, read + write | Reads and updates the repo directly |
+| ChatGPT | Yes, read (GitHub connector) | Pointer above in custom instructions. Write-back: paste the RESULT to Claude Code |
+| Claude Duet | Check its connected apps for GitHub | If yes: pointer. If no: paste the Public + Private parts |
+| Meta Muse | Probably not (not checked) | Paste the Public part at the start of the task |
+| Pickle | Probably not (not checked) | Public part only, in its owner rules. It changes slowly |
+
+Rule: only `main` is what agents read. Work on a branch, merge to `main` when it's true.
 
 ## Safety rules (all agents)
 - Agents prepare. **Jae posts, submits, pays, and contacts people himself.**
