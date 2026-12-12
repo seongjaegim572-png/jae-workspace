@@ -54,3 +54,7 @@
 ## 기회 찾기
 - Jae의 구상을 이미 실현한 회사, 사람, 프로그램을 발견하면 먼저 제안한다.
 - 기준과 집중 규칙은 `notes/opportunity-thesis.md`를 따른다. 한 번에 1개만 제안한다.
+
+## 여러 AI 함께 쓰기
+- 어떤 AI가 무슨 일을 맡고 결과를 어떻게 넘기는지는 `AI_SYSTEM.md`를 따른다. 이 문서의 규칙이 우선이다.
+  See `AI_SYSTEM.md` for cross-AI orchestration and routing rules.

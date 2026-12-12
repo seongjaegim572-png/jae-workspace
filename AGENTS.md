@@ -15,3 +15,8 @@
 - 게시, 지원, 결제, 연락은 하지 않는다. Jae가 직접 한다.
 - 비밀번호·API 키, 환자 정보, 건강 정보, 군 관련 정보는 저장소에 넣지 않는다.
 - 새 통찰은 `notes/coach.md` 6번 표에 추가한다. 원본은 하나만 둔다.
+
+## 여러 AI 함께 쓰기
+- 일을 시작하기 전에 `AI_SYSTEM.md`를 읽는다. 어떤 AI가 무슨 일을 맡고, 결과를 어떤 경로로 넘기는지가 적혀 있다.
+  See `AI_SYSTEM.md` for cross-AI orchestration and routing rules.
+- 내 역할이 아닌 일이면 실행하지 않고, 담당 AI에게 넘길 TASK 한 장만 써서 돌려준다.
