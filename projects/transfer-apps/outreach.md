@@ -11,7 +11,7 @@ energy and urgency through work that already exists. Show, don't tell.
 
 | # | Person | Why | Channel | Status |
 |---|---|---|---|---|
-| 1 | **Jihoon Rim** (NYU Stern adjunct prof, ex-Kakao CEO, Jihoon Rim Foundation) | NYU = 1st choice. Runs a network for Korean students in the East | Email: jihoon.rim@stern.nyu.edu (Stern profile). Older CV: jrim@stern.nyu.edu | Draft below |
+| 1 | **Jihoon Rim** (NYU Stern adjunct prof, ex-Kakao CEO, Jihoon Rim Foundation) | NYU = 1st choice. Runs a network for Korean students in the East | Email: jihoon.rim@stern.nyu.edu (Stern profile). Older CV: jrim@stern.nyu.edu | **Sent 2026-12-06** |
 | 2 | **Marc Plotkin** (Clive Davis Institute, Associate Arts Professor, Grammy-shortlisted producer) | Teaches music creation + entrepreneurship = Jae's exact mix | Tisch directory page | Pick after checking his page |
 | 3 | Producers Jae learned from: **Nick Mira**, **CashMoneyAP**, **CXDY**, **Kanye West**, **brakence** | Jae learned most of his producing from Nick Mira's and CashMoneyAP's YouTube | Public channels (comments, DMs, Discord) | Idea only |
 
@@ -61,6 +61,6 @@ Military details left out on purpose (repo rule).
 
 ## Next (plan)
 - [x] Link + contribution filled (12-06)
-- [ ] Jae sends email 1
+- [x] Jae sent email 1 (2026-12-06, via Gmail draft). Wait for reply; if none by 12-20, one short follow-up.
 - [ ] Check Marc Plotkin's page → Claude drafts email 2 in English
 - [ ] Producers: decide one concrete move (e.g., a beat in Nick Mira's style, posted and tagged)
