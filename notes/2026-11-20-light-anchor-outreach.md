@@ -226,3 +226,5 @@
 - Claude Code로 콘텐츠 만드는 방식 → "AI 에이전트를 동료처럼 쓰는 사람"
 - 병원 마케팅(실제 환자 유입) → 한국 소비자 대상 실전 경험
 - 한국어 + 영어 → K-브랜드를 미국에 파는 일 (Market Operator)
+
+- 2026-12-08: 커피챗 준비 노트 → `notes/2026-12-08-light-anchor-coffee-chat-prep.md`
