@@ -11,7 +11,7 @@
   - 대체 1: Gallatin Individualized Major / 대체 2: Steinhardt Media, Culture, and Communication (Jae, 11-15)
   - SPS(Division of Applied Undergraduate Studies) 고려: Yes
 - [x] Recorded Music 버전은 `2026-11-15-nyu-recorded-music-essay.md`. 아래는 옛 Music Business 버전 (참고용)
-- [ ] Lauv: Steinhardt Music Technology 졸업 맞는지
+- [x] Lauv: NYU Steinhardt, BM in Music Technology 졸업 (Jae 확인 12-06, Wikipedia via Gemini). 3학년 때 "The Other"로 퍼블리싱 계약, 졸업까지 마침
 - [ ] 케이팝 데몬 헌터스 가수 NYU 출신 맞는지 → 맞으면 Lauv 옆에 한 줄
 - [ ] 숫자 다시 확인: Spotify 200,000, Threads 258,000 (30일), Reels 100만 x2
 

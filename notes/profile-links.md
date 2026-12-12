@@ -6,6 +6,7 @@
 |---|---|
 | LinkedIn | https://www.linkedin.com/in/seongjae-kim-5608521a4 |
 | Instagram (개인) | https://www.instagram.com/seong_jae_kim |
+| 포트폴리오 (HAA) | https://jae-kim-haa-portfolio.seong-jae-kim.chatgpt.site/ |
 
 | 릴스 300만 뷰 | https://www.instagram.com/reel/DVaq8uakWoT/ |
 | 릴스 100만 뷰 | https://www.instagram.com/reel/DR11wwEESwx/ |
@@ -14,4 +15,3 @@
 ## 나중에 채울 것
 - 음악 인스타:
 - Spotify (82 Jae):
-- 포트폴리오 / 웹사이트: https://jae-kim-haa-portfolio.seong-jae-kim.chatgpt.site/ (Jae 확인 12-06)
