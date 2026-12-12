@@ -18,14 +18,11 @@
 3. **결과는 저장소로** — 모든 결과는 파일 경로나 링크로 돌아오고, `notes/agents/log.md`에 한 줄 남긴다.
 
 ```
-        AI_SYSTEM.md (이 파일) + CLAUDE.md + notes/agents/context.md
-                                │
-   ┌──────────┬──────────┬──────┴─────┬──────────┬──────────┬──────────┐
- Pickle   Claude Duet   Claude    Claude Code   ChatGPT    Codex   Muse·Gemini
-   │ (한국 실행)  (코디)   (전략·글)  (코드·저장소) (반론)   (검증)   (감시·원자료)
-   └──────────┴──────────┴────────────┴──────────┴──────────┴──────────┘
-                                │  결과
-                 GitHub main · Google Drive · Apple 캘린더/리마인더
+AI_SYSTEM.md + CLAUDE.md + notes/agents/context.md      ← 규칙과 맥락
+   ↓
+Pickle · Claude Duet · Claude · Claude Code · ChatGPT/Codex · Muse · Gemini
+   ↓ 결과
+GitHub main · Google Drive · Apple 캘린더/리마인더
 ```
 
 ---
@@ -50,7 +47,7 @@
 
 ## 2. 역할 분담표 (Routing Table)
 
-**표에서 첫 번째 담당에게 맡긴다.** 그 담당이 할 수 없을 때만 아래 "대신"으로 넘긴다.
+**표에서 첫 번째 담당에게 맡긴다.** 그 담당이 할 수 없을 때만 "주의" 칸을 보고 다른 담당으로 넘긴다. 정해진 대체가 없으면 Claude Code에 넘긴다.
 
 | 일 유형 | 담당 | 맡기는 일 | 하지 않는 일 / 주의 |
 |---|---|---|---|
@@ -84,10 +81,15 @@
 ### 루프 1 — 리서치 루프 (원자료 → 검증 → 행동)
 
 ```
-Gemini          GitHub            Codex              Claude Duet        Pickle
-HTML 리포트  →  커밋            →  validate_report  →  액션 아이템 추출 →  한국 일정·예약 실행
-                projects/<주제>/     .py 통과/실패      (Jae용 3줄 요약)    (승인 후)
-                research/…
+Gemini: HTML 리포트 (출처 링크 포함)
+   ↓
+GitHub: projects/<주제>/research/YYYY-MM-DD-<주제>.html 로 커밋
+   ↓
+Codex: validate_report.py 검증 (실패 → Gemini로 반환)
+   ↓
+Claude Duet: Jae가 할 일 3개 이하 추출 → log.md · 프로젝트 README
+   ↓
+Pickle: 전화·예약·한국 사이트 실행 (승인 후)
 ```
 
 1. **Gemini**: 주제와 유튜브 링크 30개를 주고 HTML 원페이지 리포트를 받는다.
