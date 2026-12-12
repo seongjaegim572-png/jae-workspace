@@ -6,7 +6,7 @@
 |---|---|
 | 폴더 구조, 마스터 프롬프트, `reports/index.html` 뼈대 | 완료 |
 | 모바일 링크 배포 (`DEPLOY.md`, `wrangler.jsonc`) | 초안 (아직 배포 안 함) |
-| 첫 리서치 1건 | 계획 |
+| 첫 리서치: FL Studio 기본 플러그인 보컬 믹싱 (`prompts/filled/`) | 프롬프트 준비 완료, 제미나이 실행은 계획 |
 
 ## 폴더
 - `prompts/youtube-research.md` — 제미나이에 붙여 넣을 마스터 프롬프트
