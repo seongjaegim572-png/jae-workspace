@@ -78,3 +78,5 @@ Rule: only `main` is what agents read. Work on a branch, merge to `main` when it
 - `context.md` — paste-able "who is Jae" pack. One version for all agents.
 - `task-card.md` — task template + return template.
 - `log.md` — every task, who has it, status, where the result is.
+
+Repo root has `AI_SYSTEM.md` — the routing table and hand-off rules across all agents (Pickle, Duet, Claude, Claude Code, ChatGPT, Codex, Muse, Gemini). Read it with `CLAUDE.md`.
