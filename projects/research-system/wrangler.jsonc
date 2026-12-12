@@ -1,0 +1,11 @@
+// [초안] 리서치 아카이브 전용 Cloudflare 설정. 아직 배포 안 함.
+// 병원 홈페이지(루트 wrangler.jsonc, mirae-clinic-site)와 완전히 분리된 별도 Worker.
+// reports/ 폴더의 HTML만 그대로 올린다 (코드 없음, 정적 파일만).
+{
+  "name": "jae-research-archive",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./reports",
+    "not_found_handling": "404-page"
+  }
+}

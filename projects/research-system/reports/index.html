@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>리서치 아카이브</title>
+<style>
+  :root { --bg:#fafaf7; --fg:#1c1c1c; --muted:#6b6b6b; --line:#e4e2dc; --accent:#2f5d50; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141414; --fg:#ececec; --muted:#9a9a9a; --line:#2a2a2a; --accent:#7fbfa9; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.6 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:1.4rem; margin:0 0 4px; }
+  p.sub { color:var(--muted); margin:0 0 24px; font-size:.9rem; }
+  ul { list-style:none; padding:0; margin:0; }
+  li { border-top:1px solid var(--line); }
+  li:last-child { border-bottom:1px solid var(--line); }
+  a { display:block; padding:14px 4px; color:inherit; text-decoration:none; }
+  a .date { color:var(--muted); font-size:.85rem; display:block; }
+  a .title { color:var(--accent); font-weight:600; }
+  .empty { color:var(--muted); padding:14px 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>유튜브 딥리서치 아카이브</h1>
+  <p class="sub">제미나이가 만든 리서치 HTML 모음. 최신이 위.</p>
+  <ul>
+    <!-- 새 리포트는 이 줄 바로 아래에 한 줄씩 추가 (최신이 위). 예:
+    <li><a href="2026-12-12-보컬-믹싱-입문.html"><span class="date">2026-12-12</span><span class="title">보컬 믹싱 입문</span></a></li>
+    -->
+    <li class="empty">아직 리포트 없음</li>
+  </ul>
+</main>
+</body>
+</html>
