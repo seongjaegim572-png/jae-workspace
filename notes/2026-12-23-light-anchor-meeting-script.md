@@ -36,7 +36,12 @@
 1. "센드버드에서 무엇을 보고 라이트 앵커를 시작하셨어요?" (EN: "What did you see at Sendbird that made you start Light Anchor?") → 뭔가를 향해 뛰었는지, 그냥 떠났는지 듣기
 2. "Founding member가 첫 1~3개월 계약 동안 보통 어떤 일로 시작하나요?"
 3. "클릭이나 첫 구매 말고, 재구매나 제품 품질은 어떻게 보세요?"
-4. "후기나 사람 나오는 광고 영상은 실제 구매자·크리에이터 건가요, AI로 만든 것도 있나요? 표시는 어떻게 하세요?"
+4. **(댓글 반응 질문, 12/13 추가)** "EO 영상이랑 dy1 인스타 댓글을 다 읽어봤어요. 창업자들은 응원하는데, 소비자 쪽은 '토너도 모르면서 AI 광고로 판다'는 의심이 많더라고요.
+   저는 IBM 음성인식 얘기가 떠올랐어요. 언어학자를 빼고 데이터로 가니까 성능이 올랐잖아요. 제품 고르기나 광고 최적화는 그 논리가 맞다고 봐요.
+   그런데 댓글이 진짜 걱정하는 건 '전문성'보다 '신뢰'인 것 같아요. 이 반응은 어떻게 보세요? 후기나 사람 나오는 광고 중 AI로 만든 건 표시를 어떻게 하세요?"
+   > EN: "I read the comments on the EO video and the dy1 post. Founders cheer, but many shoppers say 'they don't even know what toner is, they sell with AI ads.' It reminded me of IBM speech recognition: fewer linguists, more data, better results. I think that logic works for picking products and ads. But the comments seem to worry less about expertise and more about trust. How do you see it? And how do you label AI-made reviews or people in ads?"
+   - 들을 것: 재구매율 숫자를 말하는지, AI 표시 기준이 있는지. 없으면 그게 내가 맡을 자리 ("진짜 사람·진짜 사용 장면 크리에이티브로 신뢰를 숫자로 올리기").
+   - 숫자 확인: dy1 글은 "8개월 차 연 환산 $7M", YC 소개는 "3개월에 $10M". 어느 게 최신인지 자연스럽게 묻기.
 5. "목표가 AI P&G라고 하셨는데, 다음 카테고리는 어떻게 고르세요?"
 6. (정철 대표님 답을 들었으면) "아마존 수출 컨설팅 하시는 대표님께 여쭤봤더니 제일 막히는 단계가 ___라고 하시더라고요. 그 부분은 어떻게 풀고 계세요?"
 7. (분위기 좋을 때만, 마지막에) 지분: "1.5%는 옵션인가요, 주식인가요? 베스팅은 언제부터 시작하나요?"
