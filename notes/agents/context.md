@@ -1,13 +1,14 @@
 # Jae — context pack for any AI agent
 
-Last update: 2026-12-11. Source: github repo `jae-workspace` (`notes/agents/context.md`).
+Last update: 2026-12-13. Source: github repo `jae-workspace` (`notes/agents/context.md`).
 If this date is newer than what you remember, this file wins.
 
 ## Public (safe for any agent, including ones that talk to other people)
 - Name: Seongjae "Jae" Kim (김성재). Korean, fluent English.
 - Roles: independent musician/producer ("82 Jae"), content creator, marketer.
 - Music: hip-hop, R&B, lo-fi, bedroom pop, hyperpop, digicore, melodic trap. FL Studio, Suno, DistroKid.
-- Content: ~3,000 Instagram followers, two Reels over 1M views.
+- Content: ~3,000 Instagram followers (2,796 on 2026-12-13), two Reels over 1M views.
+- Instagram niche now (2026-12-13): "How to say ___ in Korean" 15-second videos, SFW. Category Education. Scripts: `projects/creator-career/2026-12-13-korean-scripts-v2.md`.
 - Big goal: financial independence + a life of making music and touring worldwide.
 - Next steps: transfer to a music program in New York (NYU first), plus global content work.
 

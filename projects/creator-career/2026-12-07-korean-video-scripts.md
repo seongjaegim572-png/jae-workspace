@@ -1,5 +1,7 @@
 # Korean account: video scripts (draft)
 
+> **Replaced 2026-12-13** by `2026-12-13-korean-scripts-v2.md` (simpler format). Keep this file for history only.
+
 Made 2026-12-07 for coach Yda's ask: script the "FIRST 5 VIDEOS" and "FORMAT 2: HOW TO SAY ___ IN KOREAN" from the Niche Worksheet.
 Status: **draft**. Film on vacation (starts 2026-12-18).
 

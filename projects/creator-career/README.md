@@ -11,6 +11,8 @@
 - `creatus-application.md` — 크리투스 글로벌 콘텐츠 마케터 공고 요약 + 지원서 답변 초안
 - `plan-to-march.md` — 2027년 3월 정식 지원까지 성과 계획
 - `experiments.md` — 아이디어 7개 평가, 실험 설계, 측정·판정 규칙
+- `2026-12-13-korean-scripts-v2.md` — 한국어 계정 스크립트 40개 요약, 형식, 게시 계획, 쓴 데이터 (최신)
+- `data/` — danqiu, Sean Solo 릴스 실제 숫자 (Jae 스크린샷에서)
 - `collab.md` — 다른 Claude 세션과 같이 일하는 규칙 (기준 브랜치, 파일, 역할)
 
 ## 받은 자료 (원본은 저장소에 안 넣음)
