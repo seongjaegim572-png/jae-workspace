@@ -40,6 +40,8 @@
    저는 IBM 음성인식 얘기가 떠올랐어요. 언어학자를 빼고 데이터로 가니까 성능이 올랐잖아요. 제품 고르기나 광고 최적화는 그 논리가 맞다고 봐요.
    그런데 댓글이 진짜 걱정하는 건 '전문성'보다 '신뢰'인 것 같아요. 이 반응은 어떻게 보세요? 후기나 사람 나오는 광고 중 AI로 만든 건 표시를 어떻게 하세요?"
    > EN: "I read the comments on the EO video and the dy1 post. Founders cheer, but many shoppers say 'they don't even know what toner is, they sell with AI ads.' It reminded me of IBM speech recognition: fewer linguists, more data, better results. I think that logic works for picking products and ads. But the comments seem to worry less about expertise and more about trust. How do you see it? And how do you label AI-made reviews or people in ads?"
+   - 한 단계 더 (12/13 추가): "IBM은 단어 오류율이 진짜 목표 그 자체였는데, 광고는 클릭률이 '피부가 좋아졌나'를 재주지 않잖아요. 진짜 목표에 가까운 숫자는 뭘로 보세요?"
+     > EN: "IBM's error rate was the real goal itself. But click-through rate doesn't measure whether someone's skin got better. What number do you use that's closest to the real goal?"
    - 들을 것: 재구매율 숫자를 말하는지, AI 표시 기준이 있는지. 없으면 그게 내가 맡을 자리 ("진짜 사람·진짜 사용 장면 크리에이티브로 신뢰를 숫자로 올리기").
    - 숫자 확인: dy1 글은 "8개월 차 연 환산 $7M", YC 소개는 "3개월에 $10M". 어느 게 최신인지 자연스럽게 묻기.
 5. "목표가 AI P&G라고 하셨는데, 다음 카테고리는 어떻게 고르세요?"
@@ -60,3 +62,15 @@
 - 폰 충전 100%, 영상 오프라인 저장
 - 숫자 메모: 100만 뷰 2개, 팔로워 약 3천, 2024 스포티파이 약 20만 스트림, 릴스 1개 제작 시간 [X분]
 - 회사 숫자: 브랜드 10개, 출시 3개월에 연 환산 매출 $10M, 미국 고객 2만 명 이상 (YC 소개 기준)
+
+## 부록: 댓글 반응 요약 (EO 영상 + dy1 인스타, 12/13 Jae 스크린샷 기준)
+좋아요 많은 순. 미팅에서 그대로 인용하지 않는다. 배경으로만.
+| 주제 | 대표 댓글 (좋아요) |
+|---|---|
+| 써보지도 않은 걸 AI 가짜 후기로 판다 = 기만·광고법 위반 | 여자 소비자로서 마음이 그래요 (212), 써보지도 않고 가짜 영상 (115), AI 후기 (70), 광고법 위반 (34) |
+| 진정성: 소비자 고민 없는 브랜드 | 가짜/과대 광고에 속아 버린 경험 (67), Glow Recipe·톤28 같은 진정성 (55) |
+| 숫자만 최적화하는 엔지니어 사고 | CTR·Revenue 같은 정해진 지표만 키우면 된다는 함정 (5, 내용이 가장 날카로움), "시장에 돈이 많아서" 6:35 발언 (2) |
+| K뷰티 이미지 훼손 우려 | 고슴도치 (14), pp_universe, 인스타 0_0stride0 |
+| 업계 종사자 반감 | K뷰티 10년 브랜드 대표 (21), 종사자 "두 분 이름 기억" (11) |
+| 소수 옹호 | "돈 버는 게 사업 목적" (1), "이미 성공한 시스템" (1) |
+→ 결론: 반발의 중심은 "전문성 없음"보다 "가짜 후기·신뢰"다. 내가 맡을 자리도 여기.
