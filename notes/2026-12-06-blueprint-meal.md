@@ -1,7 +1,7 @@
 # Blueprint 식단 해 보기 (다음 휴가)
 
 상태: 계획. 휴가 때 요리, 재료는 휴가 전에 주문.
-할 일 목록: Niche Worksheet 구글 문서 맨 끝 "VACATION TO-DO"에 추가함.
+할 일 목록: [next-vacation-todo.md](next-vacation-todo.md) 4번 (2026-12-13에 Niche Worksheet 구글 문서에서 옮김).
 
 ## 레시피 1: Super Veggie (1인분, 점심)
 출처: Bryan Johnson protocol 페이지 (요약본에서 가져옴, 양은 요리 전 다시 확인)

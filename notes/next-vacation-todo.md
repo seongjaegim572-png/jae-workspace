@@ -17,3 +17,10 @@ Added 2026-11-25. Status: plan (nothing started yet).
 The marketing system in #2 exists to reach these:
 - [ ] Dialysis patients: 50+ (투석 50명 이상)
 - [ ] Inpatients: 25+ (입원 환자 25명 이상)
+
+## 4. Blueprint meals (Bryan Johnson)
+Moved here 2026-12-13 from the Niche Worksheet Google Doc.
+- [ ] Order all online ingredients on Dec 14-15 (vacation starts Dec 18)
+- [ ] Buy fresh veggies at the local store
+- [ ] Cook Super Veggie (lunch) + Nutty Pudding (breakfast)
+- Recipe + shopping list: [2026-12-06-blueprint-meal.md](2026-12-06-blueprint-meal.md)
