@@ -43,13 +43,14 @@
 
 ## 미팅 전 메일 (계획, 12/13 결정)
 - 12/21(일) 저녁 Jae가 직접 보냄. 릴스 샘플 3개 링크만. 어려운 질문(센드버드, 댓글, 위험한 가정)은 미리 보내지 않는다 → 현장 반응이 확신 체크표의 재료.
+- 언어: **영어** (12/13 Gmail 확인: Sangha 11/25, Chase 11/29 둘 다 영어로 답장. 공고도 "English + 1"). 기존 "Re: Founding Member" 스레드에 답장 (founders@ 참조 유지).
 - 초안 (상태: 초안):
-  > 제목: 12/23 커피챗 전에 보내드리는 샘플 (김성재)
-  > 안녕하세요 Chase님, Sangha님. 23일(수) 3시에 뵙기로 한 김성재입니다.
-  > 만나기 전에 [브랜드] 릴스 샘플 3개를 만들어 봤습니다. 훅만 다르게 해서, 실제로 돌린다면 클릭률과 광고비 대비 매출로 승자를 고르겠습니다.
-  > - [링크 1] / [링크 2] / [링크 3]
-  > 23일에는 크리에이티브 테스트를 어떻게 하시는지, 그리고 제가 처음 1~3개월에 맡을 수 있는 일을 여쭤보고 싶습니다.
-  > 감사합니다. 김성재 드림
+  > Hi Chase and Sangha,
+  > Looking forward to meeting on Wed, Dec 23 at 3 PM.
+  > Before we meet, I made 3 sample Reels for [brand]. Same product, different hooks. If we ran them as ads, I'd pick the winner by click-through rate and ROAS.
+  > - [link 1] / [link 2] / [link 3]
+  > On Wednesday, I'd love to hear how you test creatives today, and what I could own in the first 1-3 months.
+  > Best, Jae
 
 ## 참고 도구: Mirr (mirra.my) — 2026-11-24 조사
 - 한 주제로 카드뉴스, 숏폼 영상, 블로그, 스레드 글을 만들어 준다. 예약 발행, 댓글 모아 보기, 댓글 키워드로 자동 DM도 된다.
