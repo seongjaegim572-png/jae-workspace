@@ -41,6 +41,7 @@ Rules: SFW only (Jae shares with family and girlfriend). Girlfriend on camera: n
 ## Format 3: funny + shareable (Yda's feedback, 2026-12-14) — Draft (in doc)
 - Yda: try "funny, unexpected, or slightly provocative phrases" so people send it to a friend. Film 1–2 first, compare views, then decide.
 - Same format + end text and caption line "Send this to ___". Still SFW.
-- Scripts 41–42 (Jae's ideas, film Dec 19 as extras): 하늘에서 떨어졌어? Did you fall from heaven? / 너 귀여워, 나 귀여워, 우리 아기 귀여워 You cute, me cute, our baby cute.
+- Scripts 41–42 (Jae's ideas, film Dec 19 as extras): 천국에 비상 걸렸대. 천사 하나가 없어졌대. Heaven is in an emergency, it lost an angel. / 너 귀여워, 나 귀여워, 우리 아기 귀여워 You cute, me cute, our baby cute.
 - 43–45 (Yda's): 나 방금 변기 터뜨렸어, 너 펨보이 재질이야, 네가 게이여도 사랑해 (risk flagged: "even if" may draw angry comments; safer swap 넌 내 게이 베프야).
 - 46–50 (Claude's picks, untested): 전 남친한테 연락하지 마, 네 남친 못생겼어, 오빠 돈 많아, 너 내 스타일이야, 나 안 취했어.
+- 51–58 classic Korean pickup lines (Jae: corny, sticky lines work better; searched 2026-12-14, Lingopie/Ling lists): 하늘에서 떨어질 때 안 아팠어?, 얼굴에 풀 묻었어요. 뷰티풀., 혹시 피카츄세요?, 너희 아빠 도둑이지? (별), 어디서 타는 냄새 안 나요?, 라면 먹고 갈래?, 우리 집 고양이 볼래?, 이 안에 너 있다. Long lines: say 2–3 times, not 5. No view counts found for single pickup-line Reels; Sean Solo Hongdae pickup meme had a 47M+ video.
