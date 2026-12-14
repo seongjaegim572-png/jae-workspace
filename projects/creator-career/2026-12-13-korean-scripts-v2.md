@@ -37,3 +37,10 @@ Rules: SFW only (Jae shares with family and girlfriend). Girlfriend on camera: n
 - Name: 🇺🇸 Jae 🇰🇷 김성재 | Learn Korean. Category: Education (was Skin Care Service).
 - Bio: 🇰🇷 1 Korean phrase every day, in 15 seconds / 🗣️ Real Korean guy, English interpreter / ❤️ Teaching my girlfriend Korean / 📩 UGC/collabs → DM.
 - Later (after Dec 19): Phrases highlight, pin best 3, new profile photo, story on post days. Archive "silly cat".
+
+## Format 3: funny + shareable (Yda's feedback, 2026-12-14) — Draft (in doc)
+- Yda: try "funny, unexpected, or slightly provocative phrases" so people send it to a friend. Film 1–2 first, compare views, then decide.
+- Same format + end text and caption line "Send this to ___". Still SFW.
+- Scripts 41–42 (Jae's ideas, film Dec 19 as extras): 하늘에서 떨어졌어? Did you fall from heaven? / 너 귀여워, 나 귀여워, 우리 아기 귀여워 You cute, me cute, our baby cute.
+- 43–45 (Yda's): 나 방금 변기 터뜨렸어, 너 펨보이 재질이야, 네가 게이여도 사랑해 (risk flagged: "even if" may draw angry comments; safer swap 넌 내 게이 베프야).
+- 46–50 (Claude's picks, untested): 전 남친한테 연락하지 마, 네 남친 못생겼어, 오빠 돈 많아, 너 내 스타일이야, 나 안 취했어.
