@@ -45,4 +45,4 @@ Rules: SFW only (Jae shares with family and girlfriend). Girlfriend on camera: n
 - 43–45 (Yda's): 나 방금 변기 터뜨렸어, 너 펨보이 재질이야, 네가 게이여도 사랑해 (risk flagged: "even if" may draw angry comments; safer swap 넌 내 게이 베프야).
 - 46–50 (Claude's picks, untested): 전 남친한테 연락하지 마, 네 남친 못생겼어, 오빠 돈 많아, 너 내 스타일이야, 나 안 취했어.
 - 51–58 classic Korean pickup lines (Jae: corny, sticky lines work better; searched 2026-12-14, Lingopie/Ling lists): 하늘에서 떨어질 때 안 아팠어?, 얼굴에 풀 묻었어요. 뷰티풀., 혹시 피카츄세요?, 너희 아빠 도둑이지? (별), 어디서 타는 냄새 안 나요?, 라면 먹고 갈래?, 우리 집 고양이 볼래?, 이 안에 너 있다. Long lines: say 2–3 times, not 5. No view counts found for single pickup-line Reels; Sean Solo Hongdae pickup meme had a 47M+ video.
-- CTA test (Yda, 2026-12-14): odd scripts say the CTA out loud first, even scripts use text only; all keep big CTA text at the end. Compare views/shares after 2 weeks.
+- CTA test (Yda + Jae, 2026-12-14): film every script both ways. A = CTA said out loud first, B = text only; both keep big CTA text at the end. 1 script = 2 videos. Post A first, B 1–2 weeks later. Compare A vs B views/shares and keep the winner.
