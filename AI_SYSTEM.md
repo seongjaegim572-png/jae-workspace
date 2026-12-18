@@ -91,7 +91,7 @@ Jae 직접: 에세이 2문단 초안, SlideRoom에 낼 곡 고르기
 ```
 AI_SYSTEM.md + CLAUDE.md + notes/agents/context.md      ← 규칙과 맥락
    ↓
-Pickle · Meta Muse · MinoAI Frontier (무료)  |  Claude Duet · Claude · Claude Code · ChatGPT (유료)
+Pickle · Meta Muse · MinoAI Frontier · Gemini (무료)  |  Claude Duet · Claude · Claude Code · ChatGPT (유료)
    ↓ 결과
 GitHub main · Google Drive · Apple 캘린더/리마인더
 ```
@@ -127,6 +127,7 @@ GitHub main · Google Drive · Apple 캘린더/리마인더
 | **리마인더** | **Meta Muse** (무료) | **Apple 리마인더 전담(읽기·추가·수정·완료·삭제)** | 한국 전화·인증, 개인정보가 걸린 계정 작업, 게시 |
 | **숏폼 훅·통계** | **MinoAI Frontier** (무료) | 틱톡·인스타 훅 분석, 바이럴 훅 찾기, 계정·영상 통계 | 게시(Jae가 직접), 도구가 안 준 숫자를 추정해서 적기 |
 | **업무 코디네이터** | **Claude Duet** (유료) | Gmail·캘린더·할 일·후속 챙기기, 아침 업무 브리핑, 문서·슬라이드 1차 초안 | 저장소에 직접 커밋(안 되면 Claude Code에 넘김), 한국 전화·인증, Apple 리마인더 변경(Meta Muse 전담) |
+| **유튜브 리서치** | **Gemini** (무료) | 유튜브 영상 30개 기반 리서치 → HTML 원페이지 리포트 (`notes/agents/gemini-youtube-prompt.md`) | 유튜브 밖 리서치, 최종 판단·실행(리포트 생산까지만) |
 | **전략·글** | **Claude** (유료) | 전략 정리, 에세이 구조·피드백, 긴 글 다듬기 — **팩트 시트 기반으로만** | 팩트 시트 없이 사실을 만들기, 실행(제출·연락) |
 | **코드·저장소·영상 편집** | **Claude Code** (유료) | `jae-workspace` 구조·구현, `worker/`·Cloudflare 배포, 커밋·`main` 머지, 결과 기록, 영상 편집 | 게시·결제·대외 연락 |
 | **두 번째 의견** | **ChatGPT** (유료) | 큰 결정의 반론·크로스체크만 (아래 "일부러 두 번째 의견") | 일반 작업, 같은 일을 Claude와 표시 없이 동시에, 저장소 직접 수정 |
@@ -156,18 +157,18 @@ Gemini: HTML 리포트 (출처 링크 포함)
    ↓
 GitHub: projects/<주제>/research/YYYY-MM-DD-<주제>.html 로 커밋
    ↓
-Codex: validate_report.py 검증 (실패 → Gemini로 반환)
+Claude Code: validate_report.py 검증 (실패 → Gemini로 반환)
    ↓
 Claude Duet: Jae가 할 일 3개 이하 추출 → log.md · 프로젝트 README
    ↓
 Pickle: 전화·예약·한국 사이트 실행 (승인 후)
 ```
 
-1. **Gemini**: 주제와 유튜브 링크 30개를 주고 HTML 원페이지 리포트를 받는다.
+1. **Gemini**: `notes/agents/gemini-youtube-prompt.md` 프롬프트에 주제를 넣어 주면, Gemini가 유튜브 영상 30개 정도를 찾아 HTML 원페이지 리포트로 준다.
    - 리포트에는 반드시 **출처 링크와 영상 제목**이 들어가야 한다. 없으면 다시 받는다.
 2. **Claude Code**: 리포트를 `projects/<주제>/research/YYYY-MM-DD-<주제>.html`로 커밋한다.
    - 같은 폴더 `README.md`에 "무엇을 조사했고 다음 할 일" 3줄을 적는다.
-3. **Codex**: `validate_report.py`로 형식·출처 누락을 검사한다. 실패하면 원인만 적어 돌려준다.
+3. **Claude Code**: `validate_report.py`로 형식·출처 누락을 검사한다. 실패하면 원인만 적어 돌려준다.
 4. **Claude Duet**: 통과한 리포트에서 **Jae가 할 일 3개 이하**를 뽑아 `notes/agents/log.md`와 프로젝트 README에 남긴다.
 5. **Pickle**: 그중 전화·예약·한국 사이트가 필요한 것만 실행한다(승인 규칙은 `CLAUDE.md`).
 
@@ -176,15 +177,15 @@ Pickle: 전화·예약·한국 사이트 실행 (승인 후)
 ### 루프 2 — 개발 루프 (설계 → 검증 → main)
 
 ```
-Claude Code(설계·구현) → Codex(테스트·PR 리뷰) → GitHub main → project-hub 갱신
+Claude Code(설계·구현) → Claude Code(테스트·리뷰) → GitHub main → project-hub 갱신
 ```
 
 1. **Claude Code**: `projects/<이름>/README.md`에 목표와 다음 할 일을 먼저 적고 시작한다.
-2. **Codex**: 테스트·검증 스크립트를 돌리고 PR에서 리뷰한다. 고칠 것은 목록으로만 돌려준다.
+2. **Claude Code**: 테스트·검증 스크립트를 돌리고 리뷰(`/code-review`)한다. 고칠 것은 목록으로만 정리한다.
 3. **Claude Code**: 리뷰 반영 후 `main`에 합치고 `projects/project-hub/README.md`를 갱신한다.
 4. 사람이 확인해야 하는 것(배포 도메인, 결제, 계정 설정)은 **Jae가 직접** 한다.
 
-- 규칙: `main`에 들어가는 코드는 최소 한 번 다른 AI(Codex)의 검증을 거친다. 혼자 만들고 혼자 합치지 않는다.
+- 규칙: `main`에 들어가는 코드는 최소 한 번 테스트·리뷰(2번)를 거친다. 만들고 바로 합치지 않는다.
 
 ### 루프 3 — 생활·편입 루프 (감시 → 판단 → 실행)
 
@@ -207,8 +208,9 @@ Pickle(메일·일정 감시) ↔ Claude(에세이 피드백) ↔ Google Drive(�
 1. **중복 실행 금지** — 같은 일을 두 AI에게 동시에 시키지 않는다. 예외는 위의 "두 번째 의견"뿐이고, 그때도 표시한다.
 2. **한국 실무는 Pickle 전담** — 한국어 전화, 간편인증, 한국 공공·예매 사이트는 다른 AI에 넘기지 않는다.
 3. **유료 한도 아끼기** — Claude·Claude Code·Duet은 **같은 사용량 한도를 나눠 쓴다.**
-   - 반복 웹 감시, 가격 체크, 인스타 확인 → **Meta Muse**
-   - 유튜브 대본 리서치 → **Gemini**
+   - 반복 웹 감시, 가격 체크 등 일반 리서치 → **Claude Duet**
+   - 인스타·틱톡 훅과 통계 확인 → **MinoAI Frontier**
+   - 유튜브 리서치 → **Gemini** (`notes/agents/gemini-youtube-prompt.md`)
    - Claude 한도는 **Claude Code(코드·저장소) + 핵심 문서**에만 쓴다.
 4. **인수인계는 링크·경로로** — 다른 AI 결과를 붙여넣지 말고 `jae-workspace` 경로나 Drive 링크만 준다.
 5. **실행은 Jae가** — 게시, 지원서 제출, 결제, 다른 사람에게 연락은 AI가 하지 않는다.
@@ -224,7 +226,7 @@ Pickle(메일·일정 감시) ↔ Claude(에세이 피드백) ↔ Google Drive(�
     3. 담당은 하나: 일마다 담당 에이전트는 하나다. 그 데이터를 가진 에이전트, 또는 그 행동을 실제로 할 수 있는 에이전트에게 준다. 유료 에이전트 둘이 같은 일을 하지 않는다.
 
     **지금 쓰는 에이전트** (앱이 바뀌면 이 목록에서 해당 줄만 고친다)
-    - 무료: Pickle (전화), Muse (Apple 리마인더), MinoAI Frontier (틱톡·인스타 훅과 통계)
+    - 무료: Pickle (전화), Muse (Apple 리마인더), MinoAI Frontier (틱톡·인스타 훅과 통계), Gemini (유튜브 리서치만)
     - 유료: Claude (Claude Duet: Gmail·캘린더·할 일·후속 챙기기 / Claude Code: 저장소·코드·영상 편집), ChatGPT (두 번째 의견만)
 12. **Apple 리마인더는 Meta Muse 전담** — 애플 리마인더의 추가·수정·완료·삭제는 Meta Muse에만 맡긴다(Pickle 등 다른 AI는 읽기만 한다).
 
@@ -249,7 +251,7 @@ Pickle(메일·일정 감시) ↔ Claude(에세이 피드백) ↔ Google Drive(�
 
 | 비어 있는 것 | 채우는 AI | 비고 |
 |---|---|---|
-| `validate_report.py` (리서치 리포트 검증 스크립트) | Codex | 아직 없음. 루프 1의 3번을 돌리려면 필요 |
+| `validate_report.py` (리서치 리포트 검증 스크립트) | Claude Code | 아직 없음. 루프 1의 3번을 돌리려면 필요 |
 | 리서치 리포트 저장 위치 규칙 | Claude Code | 지금은 `projects/<주제>/research/`로 잡아 둠 — 실제로 써 보고 바꾼다 |
 | Claude Duet·Meta Muse의 GitHub 접근 여부 | Jae | 접근이 없으면 붙여넣기 동기화(`notes/agents/README.md`) |
 | `log.md` 자동 기록 | Claude Code | 지금은 손으로 한 줄 추가 |
