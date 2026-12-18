@@ -5,6 +5,7 @@ Friday: anything Waiting > 7 days → close or re-assign.
 
 | ID | Agent | Goal (short) | Status | Result saved in | Updated |
 |---|---|---|---|---|---|
+| 261218-gemini-google | Claude Code | Gemini: YouTube research + Google Docs/Sheets work, counts as free (family plan); Gmail/Calendar stay with Duet | Done (rule 11 list, §2 row, §0 diagram) | `AI_SYSTEM.md` | 2026-12-18 |
 | 261218-gemini-codex | Claude Code | Gemini back for YouTube research; Codex steps → Claude Code; other research → Claude Duet; save Gemini prompt | Done (`grep Codex AI_SYSTEM.md` → only AGENTS.md file-map line) | `AI_SYSTEM.md` §0·§2·§3·§4·§6, `notes/agents/gemini-youtube-prompt.md` | 2026-12-18 |
 | 261218-routing-table | Claude Code | Match §2 routing table to rule 11 agent list | Done (§2 table + §0 diagram updated, duplicate rule 11 → 12) | `AI_SYSTEM.md` §2 | 2026-12-18 |
 | 261218-free-first | Claude Code | Add rule 11: free first, paid only when needed, one owner + agent list | Done (`AI_SYSTEM.md` §4 rule 11, on `main`) | `AI_SYSTEM.md` §4 | 2026-12-18 |

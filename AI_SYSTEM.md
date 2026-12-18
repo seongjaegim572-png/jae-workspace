@@ -91,10 +91,12 @@ Jae 직접: 에세이 2문단 초안, SlideRoom에 낼 곡 고르기
 ```
 AI_SYSTEM.md + CLAUDE.md + notes/agents/context.md      ← 규칙과 맥락
    ↓
-Pickle · Meta Muse · MinoAI Frontier · Gemini (무료)  |  Claude Duet · Claude · Claude Code · ChatGPT (유료)
+Pickle · Meta Muse · MinoAI Frontier · Gemini* (무료)  |  Claude Duet · Claude · Claude Code · ChatGPT (유료)
    ↓ 결과
 GitHub main · Google Drive · Apple 캘린더/리마인더
 ```
+
+\* Gemini는 가족 요금제(Google AI Plus)로 이미 결제돼 추가 비용이 없어 무료처럼 쓴다.
 
 ---
 
@@ -127,7 +129,7 @@ GitHub main · Google Drive · Apple 캘린더/리마인더
 | **리마인더** | **Meta Muse** (무료) | **Apple 리마인더 전담(읽기·추가·수정·완료·삭제)** | 한국 전화·인증, 개인정보가 걸린 계정 작업, 게시 |
 | **숏폼 훅·통계** | **MinoAI Frontier** (무료) | 틱톡·인스타 훅 분석, 바이럴 훅 찾기, 계정·영상 통계 | 게시(Jae가 직접), 도구가 안 준 숫자를 추정해서 적기 |
 | **업무 코디네이터** | **Claude Duet** (유료) | Gmail·캘린더·할 일·후속 챙기기, 아침 업무 브리핑, 문서·슬라이드 1차 초안 | 저장소에 직접 커밋(안 되면 Claude Code에 넘김), 한국 전화·인증, Apple 리마인더 변경(Meta Muse 전담) |
-| **유튜브 리서치** | **Gemini** (무료) | 유튜브 영상 30개 기반 리서치 → HTML 원페이지 리포트 (`notes/agents/gemini-youtube-prompt.md`) | 유튜브 밖 리서치, 최종 판단·실행(리포트 생산까지만) |
+| **유튜브 리서치·구글 앱 작업** | **Gemini** (무료처럼: 가족 요금제 Google AI Plus, 추가 비용 없음) | 유튜브 영상 30개 기반 리서치 → HTML 원페이지 리포트 (`notes/agents/gemini-youtube-prompt.md`), Google Docs·Sheets 안에서 글쓰기·정리 | Gmail·캘린더 감시·관리(Claude Duet 전담), 최종 판단·실행 |
 | **전략·글** | **Claude** (유료) | 전략 정리, 에세이 구조·피드백, 긴 글 다듬기 — **팩트 시트 기반으로만** | 팩트 시트 없이 사실을 만들기, 실행(제출·연락) |
 | **코드·저장소·영상 편집** | **Claude Code** (유료) | `jae-workspace` 구조·구현, `worker/`·Cloudflare 배포, 커밋·`main` 머지, 결과 기록, 영상 편집 | 게시·결제·대외 연락 |
 | **두 번째 의견** | **ChatGPT** (유료) | 큰 결정의 반론·크로스체크만 (아래 "일부러 두 번째 의견") | 일반 작업, 같은 일을 Claude와 표시 없이 동시에, 저장소 직접 수정 |
@@ -226,7 +228,7 @@ Pickle(메일·일정 감시) ↔ Claude(에세이 피드백) ↔ Google Drive(�
     3. 담당은 하나: 일마다 담당 에이전트는 하나다. 그 데이터를 가진 에이전트, 또는 그 행동을 실제로 할 수 있는 에이전트에게 준다. 유료 에이전트 둘이 같은 일을 하지 않는다.
 
     **지금 쓰는 에이전트** (앱이 바뀌면 이 목록에서 해당 줄만 고친다)
-    - 무료: Pickle (전화), Muse (Apple 리마인더), MinoAI Frontier (틱톡·인스타 훅과 통계), Gemini (유튜브 리서치만)
+    - 무료: Pickle (전화), Muse (Apple 리마인더), MinoAI Frontier (틱톡·인스타 훅과 통계), Gemini (유튜브 리서치 + Google Docs·Sheets 작업. 가족 요금제로 이미 결제돼 무료처럼 쓴다. Gmail·캘린더는 Claude Duet 담당)
     - 유료: Claude (Claude Duet: Gmail·캘린더·할 일·후속 챙기기 / Claude Code: 저장소·코드·영상 편집), ChatGPT (두 번째 의견만)
 12. **Apple 리마인더는 Meta Muse 전담** — 애플 리마인더의 추가·수정·완료·삭제는 Meta Muse에만 맡긴다(Pickle 등 다른 AI는 읽기만 한다).
 
